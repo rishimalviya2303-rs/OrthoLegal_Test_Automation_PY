@@ -10,6 +10,8 @@ from openpyxl.utils import get_column_letter
 from utils.excel_reader import PROJECT_ROOT
 
 
+import utils.transport
+import utils.session
 ENCOUNTER_WORKBOOK_PATH = PROJECT_ROOT / "test_data" / "Encounter_Test_Data.xlsx"
 ENCOUNTER_SHEET_NAME = "Encounter_Test_Data"
 PQME_ENCOUNTER_WORKBOOK_PATH = PROJECT_ROOT / "test_data" / "PQME_Encounter_Test_Data.xlsx"
